@@ -72,7 +72,7 @@ code generation between them.
 |---|---|---|
 | [`pipeline/`](pipeline/) | Python 3.14 (`uv`) | Offline build. Consumes pinned upstream sources, emits the immutable artifact set |
 | [`server/`](server/) | Go | Read API. Memory-maps the pipeline's `.npy` output, opens SQLite read-only |
-| [`web/`](web/) | React 19 + TypeScript + `@xyflow/react` v12 | The UI. Layout is our own — no dagre, ELK, or d3-hierarchy, because a graph-layout engine assigns `x` by depth and here `x` is time |
+| [`web/`](web/) | React 19 + TypeScript + `@xyflow/react` v13 | The UI. Layout is our own — no dagre, ELK, or d3-hierarchy, because a graph-layout engine assigns `x` by depth and here `x` is time |
 
 ```
 docs/          specification and design documents

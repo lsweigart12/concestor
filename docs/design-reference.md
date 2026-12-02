@@ -671,7 +671,7 @@ single-page-application` would otherwise answer it with the app shell at 200.
 
 ## Stack
 
-React Flow / xyflow v12 for interaction and edge rendering, with positions driven
+React Flow / xyflow v13 for interaction and edge rendering, with positions driven
 by our own layout pass and node dragging disabled.
 
 Bloom via a post-process pass or layered blur — verify cost early and drop to flat

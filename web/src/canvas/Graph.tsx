@@ -1,7 +1,7 @@
 /**
  * The canvas.
  *
- * React Flow / xyflow v12 handles pan, zoom and hit-testing; positions come
+ * React Flow / xyflow v13 handles pan, zoom and hit-testing; positions come
  * entirely from our own layout pass and node dragging is off. The rendered set
  * is at most `2|L| − 1` nodes, so a DOM/SVG renderer is right here even though
  * the source dataset is 2.4M leaves.
@@ -31,7 +31,7 @@ import {
   ReactFlow,
   ReactFlowProvider,
   useReactFlow,
-  useStore,
+  useViewportStore,
   type Edge,
   type Node,
   type Viewport,
@@ -343,11 +343,11 @@ function Inner(props: GraphProps) {
     },
     [classifyWheel, onWheelSample, wheel],
   );
-  const zoom = useStore((s) => s.transform[2]);
-  const tx = useStore((s) => s.transform[0]);
-  const ty = useStore((s) => s.transform[1]);
-  const vw = useStore((s) => s.width);
-  const vh = useStore((s) => s.height);
+  const zoom = useViewportStore((s) => s.transform[2]);
+  const tx = useViewportStore((s) => s.transform[0]);
+  const ty = useViewportStore((s) => s.transform[1]);
+  const vw = useViewportStore((s) => s.width);
+  const vh = useViewportStore((s) => s.height);
   const reduced = useMemo(() => prefersReduced(), []);
   const [flaring, setFlaring] = useState<number | null>(null);
   const playedToken = useRef<number | null>(null);

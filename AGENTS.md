@@ -18,7 +18,7 @@ split — is the feature to protect when simplifying something else.
 docs/          the specification and design references
 pipeline/      the offline build pipeline (Python) — see pipeline/README.md
 server/        the read API (Go) — mmaps the arrays, opens the DB read-only
-web/           the UI (React + xyflow v12). The signature interaction lives here
+web/           the UI (React + xyflow v13). The signature interaction lives here
 snapshot/      pinned upstream sources. Gitignored except manifest.json
 build/         derived artifacts. Gitignored
 ```
@@ -35,7 +35,7 @@ runtime, no FFI, no code generation between them.
   makes it 10.9 MB, not 21.8). `Any` is allowed only for decoded JSON.
 - **Server: Go**, in `server/`. Static binary, mmap, read-only SQLite. Reads the
   pipeline's `.npy` files directly — there is no `topology.bin`.
-- **Frontend: React 19 + TypeScript + `@xyflow/react` v12**, in `web/`. Layout is
+- **Frontend: React 19 + TypeScript + `@xyflow/react` v13**, in `web/`. Layout is
   our own — **no dagre, ELK, or d3-hierarchy**, because a graph-layout engine
   assigns `x` by depth and here `x` is time.
 
