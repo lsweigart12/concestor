@@ -515,7 +515,7 @@ surface, motion, and stack. This section records only what is specific to *this*
 
 The dataset is 2.4M leaves; the rendered set is not. `|L|` selections produce at most
 `2|L| − 1` nodes after suppression — ten species is nineteen nodes; a drill-down lane adds
-tens more. Drawing dozens to low hundreds of elements is what makes xyflow v12 viable (real
+tens more. Drawing dozens to low hundreds of elements is what makes xyflow v13 viable (real
 text, `getTotalLength()` draw-on animation, inline SVG silhouettes, native hit-testing,
 accessibility). The large source dataset is the wrong number to optimize against.
 
